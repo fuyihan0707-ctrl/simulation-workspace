@@ -1,0 +1,34 @@
+{
+  "project_id": "dem_nvp_single_chain_20pair_temperature_scan",
+  "polymer": {
+    "architecture": "alternating DEM-NVP",
+    "repeat_pairs": 20,
+    "chain_count": 1,
+    "termini": "hydrogen_capped",
+    "reference_chain_mass_g_mol": 5674.725,
+    "parameterization": "use the existing whole-chain GAFF2/AM1-BCC screening parameter set with SQM grms_tol = 0.5; no reparameterization is scheduled in this scan",
+    "future_sensitivity_test": "a tighter SQM threshold remains a follow-up only if the single-chain temperature trend is ambiguous"
+  },
+  "reference_dilution": {
+    "source_system": "PNIPAM 30-mer plus approximately 23000 waters in Tavagnacco et al. (2018)",
+    "target_polymer_mass_fraction": 0.00812659,
+    "target_polymer_mass_percent": 0.812659,
+    "water_count_from_reference_mass_fraction": 38447,
+    "initial_cubic_box_nm": 10.68,
+    "definition": "The water count must be recalculated from the reviewed final-chain molar mass before packing. The box length is an initial density-matched estimate; NPT determines its final value."
+  },
+  "temperature_windows_K": [243, 253, 263, 273, 283, 293, 303, 313, 323],
+  "sampling": {
+    "window_relation": "independent isothermal trajectories from the same equilibrated solvated starting structure, with distinct velocity seeds",
+    "production_ensemble": "NPT",
+    "production_length_ns_per_window": 300,
+    "total_production_us": 2.7,
+    "integration_timestep_fs": 2,
+    "pressure_bar": 1.0
+  },
+  "water_model_decision": {
+    "reference_article": "TIP4P/Ice",
+    "recommended_for_243_to_323K_scan": "TIP4P/Ice after validating GROMACS topology, density and GAFF2 cross interactions",
+    "not_equivalent": "The existing GAFF2/TIP3P 8-chain simulations cannot be treated as a low-temperature physical reference at 243 K."
+  }
+}

@@ -1,0 +1,17 @@
+# macOS and local scratch files
+.DS_Store
+.tmp/
+tmp/
+
+# Large, reproducible molecular-dynamics run evidence is archived locally.
+# Keep MD source, topology, MDP, configuration and documentation in Git.
+simulation/MD/**/archive/
+simulation/MD/**/runs/
+simulation/MD/**/*.xtc
+simulation/MD/**/*.trr
+simulation/MD/**/*.edr
+simulation/MD/**/*.cpt
+simulation/MD/**/*.tpr
+
+# This directory is maintained and pushed as its own Git repository.
+simulation/MD/DEM-NVP/

@@ -1,0 +1,31 @@
+{
+  "case_id": "dem_nvp_alt_20x8_273K_60wt",
+  "temperature_K": 273.15,
+  "polymer": {
+    "sequence": ["DEM", "NVP"],
+    "repeat_pairs_per_chain": 20,
+    "chain_count": 8,
+    "chain_termini": "hydrogen_capped",
+    "terminal_mass_g_mol_per_chain": 2.016,
+    "monomer_formulae": {
+      "DEM": {"C": 8, "H": 12, "O": 4},
+      "NVP": {"C": 6, "H": 9, "N": 1, "O": 1}
+    }
+  },
+  "solvent": {
+    "water_model": "TIP3P",
+    "water_formula": {"H": 2, "O": 1},
+    "water_count": 1680,
+    "polymer_mass_fraction": 0.60,
+    "ions": "none"
+  },
+  "packing": {
+    "construction_box_length_nm": 6.3,
+    "packmol_tolerance_angstrom": 1.6,
+    "seed": 26052
+  },
+  "simulation": {
+    "velocity_seed": 26053,
+    "production_ns": 50
+  }
+}
